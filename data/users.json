@@ -1,0 +1,26 @@
+{
+  "alice": {
+    "dept": "students",
+    "roles": ["student"],
+    "scopes": ["read"],
+    "clearance": 1,
+    "mfa": true,
+    "password_hash": "pbkdf2_sha256$200000$0aeb28290671d705bb1a321d1fdb1174$5c297bd12e36219f911f99d13a90e0def2f58b8536f3a9567579a071bc3001ee"
+  },
+  "bob": {
+    "dept": "students",
+    "roles": ["student"],
+    "scopes": ["read"],
+    "clearance": 1,
+    "mfa": true,
+    "password_hash": "pbkdf2_sha256$200000$fd728a32a3eef429c2c1f7946171f3c2$ab26e0d1615a6dab5477c6a343f8ca96a260f16ae182bce4b938a8c05e9732ec"
+  },
+  "teacher": {
+    "dept": "teachers",
+    "roles": ["teacher"],
+    "scopes": ["read", "delete"],
+    "clearance": 3,
+    "mfa": true,
+    "password_hash": "pbkdf2_sha256$200000$f9dc105d35816e567e73dfb1e30b4106$373fc29960bb62d82bac1f8b406af3e1e2103719c09482a357a3e593369656ad"
+  }
+}

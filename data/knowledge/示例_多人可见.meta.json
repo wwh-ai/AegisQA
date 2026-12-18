@@ -1,0 +1,6 @@
+{
+  "tenant": "school-a",
+  "sensitivity": "internal",
+  "readers": ["alice", "bob", "teacher"],
+  "min_clearance": 1
+}
