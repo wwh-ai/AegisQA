@@ -497,4 +497,4 @@ Python 的 `import` 找包靠 `sys.path`。直接运行 `python apps\web_app.py`
 
 ## 九、许可与用途
 
-学习与内部演示用途。所有课程参考代码位于 `e:\GodSystem\Gsys` 与 `e:\GodSystem\AI学习`，本项目是它们的收敛重写，不直接引用。
+学习与内部演示用途。
