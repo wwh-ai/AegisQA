@@ -1,0 +1,31 @@
+name: tests
+
+# 全部用例都是离线的：不需要 API Key，不访问网络，也不起服务。
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    # 项目主目标是 Windows 本机，桌面入口依赖 tkinter，Windows 运行器自带，
+    # 换成 ubuntu 还要额外装 python3-tk，没必要。
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Compile all
+        run: python -m compileall -q .
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v

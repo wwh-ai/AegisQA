@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+.venv/
+venv/
+
+# 运行期产物：审计库与长期记忆库都是本机数据，不进版本库
+data/audit/
+data/memory.sqlite3
+*.sqlite3
+
+# 编辑器与工具目录
+.trae/
+.vscode/
+*.log
